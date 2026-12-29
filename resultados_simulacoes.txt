@@ -1,0 +1,80 @@
+
+==================================================
+SIMULAÇÃO 1 - RESULTADOS FINAIS
+==================================================
+Total de partidas: 31
+Total de assentos disponíveis: 124
+Total de assentos ocupados: 120
+Taxa de aproveitamento: 96.77%
+Tempo médio total na fila: 19.08 segundos
+
+Tempos médios por fila:
+  LS: 21.44 segundos
+  LT: 12.44 segundos
+  RT: 12.22 segundos
+  RS: 26.75 segundos
+==================================================
+
+==================================================
+SIMULAÇÃO 2 - RESULTADOS FINAIS
+==================================================
+Total de partidas: 31
+Total de assentos disponíveis: 124
+Total de assentos ocupados: 120
+Taxa de aproveitamento: 96.77%
+Tempo médio total na fila: 18.99 segundos
+
+Tempos médios por fila:
+  LS: 21.36 segundos
+  LT: 12.34 segundos
+  RT: 12.12 segundos
+  RS: 26.67 segundos
+==================================================
+
+==================================================
+SIMULAÇÃO 3 - RESULTADOS FINAIS
+==================================================
+Total de partidas: 31
+Total de assentos disponíveis: 124
+Total de assentos ocupados: 120
+Taxa de aproveitamento: 96.77%
+Tempo médio total na fila: 19.09 segundos
+
+Tempos médios por fila:
+  LS: 21.44 segundos
+  LT: 12.46 segundos
+  RT: 12.25 segundos
+  RS: 26.75 segundos
+==================================================
+
+==================================================
+SIMULAÇÃO 4 - RESULTADOS FINAIS
+==================================================
+Total de partidas: 31
+Total de assentos disponíveis: 124
+Total de assentos ocupados: 120
+Taxa de aproveitamento: 96.77%
+Tempo médio total na fila: 19.16 segundos
+
+Tempos médios por fila:
+  LS: 21.50 segundos
+  LT: 12.54 segundos
+  RT: 12.32 segundos
+  RS: 26.80 segundos
+==================================================
+
+==================================================
+SIMULAÇÃO 5 - RESULTADOS FINAIS
+==================================================
+Total de partidas: 31
+Total de assentos disponíveis: 124
+Total de assentos ocupados: 120
+Taxa de aproveitamento: 96.77%
+Tempo médio total na fila: 19.15 segundos
+
+Tempos médios por fila:
+  LS: 21.49 segundos
+  LT: 12.53 segundos
+  RT: 12.31 segundos
+  RS: 26.80 segundos
+==================================================
